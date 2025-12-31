@@ -1,0 +1,7 @@
+import random
+
+cards = ["Ace", "King", "Queen", "Jack"]
+random.shuffle(cards)
+
+for card in cards:
+    print(card)

@@ -1,0 +1,4 @@
+import statistics
+
+numbers = [45, 55, 65, 75]
+print(statistics.mean(numbers))

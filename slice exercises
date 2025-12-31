@@ -1,0 +1,9 @@
+import sys
+
+if len(sys.argv) > 1:
+    names = sys.argv[1:]
+else:
+    names = input("Enter names separated by spaces: ").split()
+
+for name in names:
+    print("Hello,", name)
